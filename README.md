@@ -167,6 +167,7 @@ A curated list of awesome tech resources for customer success professionals. Thi
 - **[AskNicely](https://www.asknicely.com/)** - Real-time customer feedback.
 - **[SatisMeter](https://www.satismeter.com/)** - In-app NPS and feedback tool.
 - **[Promoter.io](https://www.promoter.io/)** - Also under advocacy platforms.
+- **[howdwedo](https://howdwedo.app/)** - One-question NPS email surveys for small service companies.
 
 ## Community Platforms
 
