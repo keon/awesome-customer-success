@@ -57,6 +57,7 @@ A curated list of awesome tech resources for customer success professionals. Thi
 - **[HubSpot CRM](https://www.hubspot.com/products/crm)** - Free CRM with a universal inbox and email templates.
 - **[Zoho CRM](https://www.zoho.com/crm/)** - Cloud-based CRM for sales, marketing, and support.
 - **[Pipedrive](https://www.pipedrive.com/)** - Sales CRM and pipeline management software.
+- **[Lead Scorer MCP](https://lead-scorer.com/docs/mcp)** - Shared CRM for qualifying B2B prospects, preparing follow-ups for review, and tracking sales opportunities from an AI agent over OAuth.
 
 ## Customer Support and Helpdesk Software
 
