@@ -111,6 +111,7 @@ A curated list of awesome tech resources for customer success professionals. Thi
 
 - **[Slack](https://slack.com/)** - Collaboration hub connecting teams and tools.
 - **[Microsoft Teams](https://www.microsoft.com/en-us/microsoft-teams/group-chat-software)** - Chat-based workspace in Office 365.
+- **[wa2agent](https://wa2agent.link)** - Hosted, read-only WhatsApp MCP server that lets Instinct and Muse track promised follow-ups in the customer chats you choose.
 - **[Zoom](https://zoom.us/)** - Video communications platform.
 - **[Google Workspace](https://workspace.google.com/)** - Cloud computing and collaboration tools.
 - **[Asana](https://asana.com/)** - Work management platform to stay focused on goals.
