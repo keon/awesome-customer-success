@@ -90,6 +90,7 @@ A curated list of awesome tech resources for customer success professionals. Thi
 - **[Hotjar](https://www.hotjar.com/)** - Heatmaps and user feedback to understand behavior.
 - **[feedback.tools](https://feedback.tools/)** - AI-powered platform to capture, organize, and prioritize user feedback from all channels.
 - **[Quackback](https://quackback.io/)** - Open source feedback platform with voting boards, public roadmaps, and changelogs.
+- **[Tickwell for Wix](https://addons.greatwork.company/wix/timed-quizzes?ref=keon-awesome-customer-success)** - Timed quizzes and exams for Wix sites: a server-kept clock, saved answers handed in at time-up, question banks and PDF certificates.
 
 ## Data Analytics and Business Intelligence
 
