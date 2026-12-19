@@ -40,6 +40,7 @@ A curated list of awesome tech resources for customer success professionals. Thi
 - **[SmartKarrot](https://www.smartkarrot.com/)** - AI-powered platform with sentiment analysis and health scoring.
 - **[Vitally](https://www.vitally.io/)** - AI-driven customer success automation and insights platform with powerful analytics.
 - **[CustomerSuccessBox](https://customersuccessbox.com/)** - B2B SaaS-focused customer success platform with health scoring and automation.
+- **[Momentum AI Managed Agents](https://agents.needmomentum.com)** - Managed 24/7 AI operators for customer response, qualification, appointment booking, CRM sync, and ongoing QA with human approval gates.
 
 ## Customer Intelligence and Analytics
 
