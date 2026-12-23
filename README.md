@@ -90,6 +90,7 @@ A curated list of awesome tech resources for customer success professionals. Thi
 - **[Hotjar](https://www.hotjar.com/)** - Heatmaps and user feedback to understand behavior.
 - **[feedback.tools](https://feedback.tools/)** - AI-powered platform to capture, organize, and prioritize user feedback from all channels.
 - **[Quackback](https://quackback.io/)** - Open source feedback platform with voting boards, public roadmaps, and changelogs.
+- **[Okaypath for Wix](https://addons.greatwork.company/wix/form-approvals?ref=keon-awesome-customer-success)** - Okaypath turns Wix Forms submissions into approval requests. Approvers decide from an email link, no Wix account needed, and every decision is kept.
 
 ## Data Analytics and Business Intelligence
 
