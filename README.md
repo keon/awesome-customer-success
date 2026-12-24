@@ -196,6 +196,7 @@ A curated list of awesome tech resources for customer success professionals. Thi
 - **[HubSpot Resources](https://www.hubspot.com/resources/customer-success)** - Guides and templates.
 - **[Catalyst Blog](https://catalyst.io/blog)** - Insights on success management.
 - **[The CS Cafe Newsletter](https://www.thecscafe.com)** - Weekly Customer Success Newsletter by Hakan Ozturk.
+- **[CX & Satisfaction Advisor — 客户体验与满意度管理顾问](https://github.com/sunfan1014/SLI-cx-satisfaction-advisor)** - Free AI expert (WorkBuddy skill) for customer experience & satisfaction teams: locates the broken link in your customer-experience loop and returns a diagnosis map, a self-check table, and a 10-question self-test — no data required, no data collected.
 
 ---
 
