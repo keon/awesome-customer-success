@@ -66,6 +66,7 @@ A curated list of awesome tech resources for customer success professionals. Thi
 - **[Help Scout](https://www.helpscout.com/)** - Simple help desk for small businesses.
 - **[Kayako](https://www.kayako.com/)** - Unified service platform with live chat and email.
 - **[Workforce Wave](https://www.workforcewave.com/)** - AI voice agent that answers calls, books appointments, and handles after-hours customer inquiries.
+- **[RelayMail](https://relaymail.app/?ref=keon-awesome-customer-success)** - Forward support@ to a Slack channel and reply from the thread. The customer gets a normal email and their answer lands in the same thread.
 
 ## Onboarding and Training Tools
 
