@@ -66,6 +66,7 @@ A curated list of awesome tech resources for customer success professionals. Thi
 - **[Help Scout](https://www.helpscout.com/)** - Simple help desk for small businesses.
 - **[Kayako](https://www.kayako.com/)** - Unified service platform with live chat and email.
 - **[Workforce Wave](https://www.workforcewave.com/)** - AI voice agent that answers calls, books appointments, and handles after-hours customer inquiries.
+- **[Galdo](https://getgaldo.com)** - Automatically turns how support agents solve tickets into step-by-step guides.
 
 ## Onboarding and Training Tools
 
