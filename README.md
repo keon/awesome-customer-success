@@ -66,6 +66,7 @@ A curated list of awesome tech resources for customer success professionals. Thi
 - **[Help Scout](https://www.helpscout.com/)** - Simple help desk for small businesses.
 - **[Kayako](https://www.kayako.com/)** - Unified service platform with live chat and email.
 - **[Workforce Wave](https://www.workforcewave.com/)** - AI voice agent that answers calls, books appointments, and handles after-hours customer inquiries.
+- **[Ticket Archive Maker](https://traqxsoftware.com/ticket-archive-maker)** - Turns a Zendesk JSON ticket export into an archive you can search offline; free for the 100 newest tickets, with a paid version.
 
 ## Onboarding and Training Tools
 
