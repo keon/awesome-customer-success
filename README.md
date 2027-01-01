@@ -68,7 +68,6 @@ A curated list of awesome tech resources for customer success professionals. Thi
 - **[Workforce Wave](https://www.workforcewave.com/)** - AI voice agent that answers calls, books appointments, and handles after-hours customer inquiries.
 - **[Mujib](https://aimujib.com)** - Self-serve AI customer support agents for WhatsApp, Instagram, Messenger, web chat and voice calls, in many languages and local dialects.
 
-
 ## Onboarding and Training Tools
 
 - **[WalkMe](https://www.walkme.com/)** - Simplifies user experience and drives action.
