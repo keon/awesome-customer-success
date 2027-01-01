@@ -82,6 +82,7 @@ A curated list of awesome tech resources for customer success professionals. Thi
 
 ## Customer Feedback and Survey Tools
 
+- **[FormPine](https://formpine.com/skills)** - Embed customer satisfaction surveys and review aggregate ratings.
 - **[SurveyMonkey](https://www.surveymonkey.com/)** - Online survey development tools.
 - **[Typeform](https://www.typeform.com/)** - Interactive forms, surveys, and quizzes.
 - **[Qualtrics](https://www.qualtrics.com/)** - Customer experience management and feedback.
